@@ -1,0 +1,83 @@
+body{
+  background-color: black;
+  margin: 10px;
+  padding: 10px;
+}
+
+header {
+  border: 3px solid rgb(0, 255, 64);
+  background: rgb(145, 145, 121);
+  text-align: center;
+  padding: 8px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+main {
+  display: flex;
+  gap: 8px;
+  border: 3px solid rgb(0, 255, 64);
+  background: rgb(145, 145, 121);
+  padding: 8px;
+  margin-bottom: 8px;
+}
+
+nav {
+  border: 3px solid rgb(0, 255, 64);
+  background: rgb(145, 145, 121);
+  width: 320px;
+  height: 410px;
+  padding: 8px;
+}
+
+nav h2 {
+  font-size: 50px;
+  font-weight: bold;
+  margin-bottom: 6px;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  width: 110px;
+  height: 100px;
+}
+
+nav ul li {
+  background: #3a2727;
+  width: 245px;
+  height: 50px;
+  text-align: center;
+  margin: 15px;
+  padding: 5px;
+}
+
+section {
+  border: 3px solid rgb(0, 255, 64);
+  border-radius: 16px;
+  background: rgb(145, 145, 121);
+  padding: 15px;
+  width: 1015px;
+}
+
+section h2{
+  text-align: center;
+  color: black;
+  font-size: 70px;
+}
+
+section p{
+  text-align: center;
+  font-size: 30px;
+  margin: 10px;
+  padding: 10px;
+}
+
+footer {
+  border: 3px solid rgb(0, 255, 64);
+  background: rgb(145, 145, 121);
+  text-align: center;
+  padding: 6px;
+  font-size: 15px;
+}
